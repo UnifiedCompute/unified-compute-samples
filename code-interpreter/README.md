@@ -24,9 +24,11 @@ python agent.py data/orders.csv "Which product line grew fastest in 2025? Make a
 
 ## How it works
 
-- `Sandbox.create` starts a `python:3.12` sandbox with 2 vCPU and 4 GB. The `with` block terminates it, even on errors.
+- `Sandbox.create` starts a `python:3.12` sandbox with 2 vCPUs and 4 GB. The `with` block terminates it, even on errors.
 - The data file is uploaded with `sb.files.write`.
 - Claude gets two tools. `run_python` writes the program to a file in the sandbox and runs it as a new process;
   `run_shell` runs a command such as `pip install`. Output, exit code and time-outs go back to Claude.
-- The Anthropic SDK's tool runner calls the tools until Claude answers.
+- The Anthropic SDK's tool runner calls the tools until Claude answers. Prompt caching is on, because each
+  turn re-sends the conversation, and the script prints the tokens Claude used.
+- Progress goes to stderr: a line per tool call, plus the last line of output when a call fails.
 - Everything Claude saved under `/tmp/outputs` is downloaded with `sb.files.list` and `sb.files.read`.

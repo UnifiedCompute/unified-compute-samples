@@ -31,6 +31,9 @@ SYSTEM = f"""You are a data analyst working in a Linux sandbox with Python 3.12.
 - Install packages with run_shell, for example `pip install --quiet pandas matplotlib`.
 - Draw charts with matplotlib's Agg backend and save them as PNG files in {OUT_DIR}.
   Anything in {OUT_DIR} is given to the user when you finish.
+- Put one chart in each figure, about 6.4 by 4 inches at 200 dpi with text at 12 pt or larger, so it
+  stays readable on a phone. Keep the style plain: no top or right spines, light grid lines, and
+  labels on the lines instead of a legend where that fits.
 
 Finish with a short answer to the user's question that names any files you saved."""
 
@@ -42,6 +45,16 @@ def format_result(result: ExecResult) -> str:
         output = output[:MAX_RESULT_CHARS] + f"\n[output cut at {MAX_RESULT_CHARS} characters]"
     status = "timed out" if result.timed_out else f"exit code {result.exit_code}"
     return f"[{status}, {result.duration_ms} ms]\n{output}"
+
+
+def log_call(label: str, result: ExecResult) -> None:
+    """Print one line per tool call, plus the last line of output when the call failed."""
+    status = "timed out" if result.timed_out else f"exit {result.exit_code}"
+    print(f"  {label}  ->  {status}", file=sys.stderr)
+    if result.timed_out or result.exit_code != 0:
+        lines = [line for line in result.output.splitlines() if line.strip()]
+        if lines:
+            print(f"      {lines[-1][:100]}", file=sys.stderr)
 
 
 def make_tools(sb: Sandbox) -> list:
@@ -58,7 +71,7 @@ def make_tools(sb: Sandbox) -> list:
         path = f"{CELL_DIR}/cell_{next(cell_numbers)}.py"
         sb.files.write(path, code)
         result = sb.exec(f"python3 {path}", cwd="/tmp", timeout=120)
-        print(f"  run_python  {path}  ->  exit {result.exit_code}", file=sys.stderr)
+        log_call(f"run_python  {path}", result)
         return format_result(result)
 
     @beta_tool
@@ -69,7 +82,9 @@ def make_tools(sb: Sandbox) -> list:
             command: A command line, run with sh -c.
         """
         result = sb.exec(command, cwd="/tmp", timeout=300)
-        print(f"  run_shell   {command[:60]}  ->  exit {result.exit_code}", file=sys.stderr)
+        first_line = command.strip().splitlines()[0] if command.strip() else ""
+        shown = first_line[:60] + ("..." if len(first_line) > 60 or "\n" in command.strip() else "")
+        log_call(f"run_shell   {shown}", result)
         return format_result(result)
 
     return [run_python, run_shell]
@@ -105,18 +120,29 @@ def main() -> None:
             system=SYSTEM,
             tools=make_tools(sb),
             output_config={"effort": "high"},
+            cache_control={"type": "ephemeral"},  # each turn re-sends the conversation; cache it
             # If Claude Opus 5.5 declines a request, the API retries it on a suitable fallback model.
             betas=["server-side-fallback-2026-07-01"],
             fallbacks="default",
             messages=[{"role": "user", "content": f"{args.question}\n\nThe file is {remote_file}."}],
         )
         final = None
+        tokens = {"input": 0, "cached": 0, "output": 0}
         for message in runner:
             final = message
+            usage = message.usage
+            tokens["input"] += usage.input_tokens + (usage.cache_creation_input_tokens or 0)
+            tokens["cached"] += usage.cache_read_input_tokens or 0
+            tokens["output"] += usage.output_tokens
 
         if final is None or final.stop_reason == "refusal":
             sys.exit("Claude declined this request.")
-        print("\n" + "".join(block.text for block in final.content if block.type == "text"))
+        print("\n" + "".join(block.text for block in final.content if block.type == "text") + "\n")
+        print(
+            f"Claude used {tokens['input']:,} input tokens, {tokens['cached']:,} cached input tokens "
+            f"and {tokens['output']:,} output tokens.",
+            file=sys.stderr,
+        )
 
         args.out.mkdir(parents=True, exist_ok=True)
         for item in sb.files.list(OUT_DIR):
