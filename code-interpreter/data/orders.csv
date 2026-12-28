@@ -1,0 +1,1093 @@
+order_id,date,region,product_line,units,unit_price
+10001,2025-01-01,North,Notebooks,7,5.92
+10002,2025-01-01,South,Notebooks,7,6.21
+10003,2025-01-01,East,Notebooks,5,6.27
+10004,2025-01-01,West,Notebooks,5,5.94
+10005,2025-01-01,North,Backpacks,4,44.81
+10006,2025-01-01,North,Pens,13,1.88
+10007,2025-01-01,South,Pens,16,1.66
+10008,2025-01-01,East,Pens,12,1.7
+10009,2025-01-01,North,Desk lamps,1,30.59
+10010,2025-01-01,South,Desk lamps,1,29.1
+10011,2025-01-01,East,Desk lamps,2,30.85
+10012,2025-01-01,West,Desk lamps,2,31.61
+10013,2025-01-04,North,Notebooks,5,6.53
+10014,2025-01-04,South,Notebooks,8,6.41
+10015,2025-01-04,East,Notebooks,7,6.13
+10016,2025-01-04,North,Backpacks,2,46.21
+10017,2025-01-04,East,Backpacks,3,48.01
+10018,2025-01-04,East,Pens,15,1.81
+10019,2025-01-04,South,Desk lamps,2,31.08
+10020,2025-01-04,West,Desk lamps,1,32.17
+10021,2025-01-07,West,Notebooks,4,5.87
+10022,2025-01-07,North,Backpacks,4,44.41
+10023,2025-01-07,South,Backpacks,5,44.13
+10024,2025-01-07,East,Backpacks,4,46.01
+10025,2025-01-07,North,Pens,10,1.86
+10026,2025-01-07,West,Pens,16,1.73
+10027,2025-01-07,North,Desk lamps,2,29.52
+10028,2025-01-07,South,Desk lamps,1,29.91
+10029,2025-01-07,East,Desk lamps,1,30.06
+10030,2025-01-07,West,Desk lamps,2,30.81
+10031,2025-01-10,North,Notebooks,2,6.52
+10032,2025-01-10,South,Notebooks,4,6.45
+10033,2025-01-10,West,Notebooks,8,6.7
+10034,2025-01-10,South,Backpacks,2,46.07
+10035,2025-01-10,East,Backpacks,3,43.68
+10036,2025-01-10,West,Backpacks,3,44.37
+10037,2025-01-10,North,Pens,15,1.66
+10038,2025-01-10,South,Pens,15,1.72
+10039,2025-01-10,East,Pens,18,1.66
+10040,2025-01-10,West,Pens,11,1.71
+10041,2025-01-10,North,Desk lamps,2,33.57
+10042,2025-01-10,South,Desk lamps,2,31.12
+10043,2025-01-10,East,Desk lamps,2,30.07
+10044,2025-01-13,North,Notebooks,6,5.87
+10045,2025-01-13,East,Notebooks,7,5.88
+10046,2025-01-13,West,Notebooks,7,6.8
+10047,2025-01-13,East,Backpacks,3,48.76
+10048,2025-01-13,West,Backpacks,4,48.81
+10049,2025-01-13,North,Pens,16,1.89
+10050,2025-01-13,South,Desk lamps,2,31.28
+10051,2025-01-13,East,Desk lamps,2,30.14
+10052,2025-01-13,West,Desk lamps,2,32.12
+10053,2025-01-16,South,Notebooks,10,6.78
+10054,2025-01-16,East,Notebooks,4,6.06
+10055,2025-01-16,West,Notebooks,6,6.46
+10056,2025-01-16,East,Backpacks,4,47.9
+10057,2025-01-16,North,Pens,10,1.83
+10058,2025-01-16,East,Pens,8,1.67
+10059,2025-01-16,North,Desk lamps,2,30.7
+10060,2025-01-16,South,Desk lamps,1,33.34
+10061,2025-01-16,West,Desk lamps,2,33.14
+10062,2025-01-19,South,Notebooks,6,6.66
+10063,2025-01-19,North,Backpacks,3,43.3
+10064,2025-01-19,West,Backpacks,3,49.92
+10065,2025-01-19,North,Pens,19,1.68
+10066,2025-01-19,South,Pens,9,1.7
+10067,2025-01-19,East,Pens,12,1.73
+10068,2025-01-19,West,Pens,13,1.87
+10069,2025-01-19,North,Desk lamps,1,33.14
+10070,2025-01-19,South,Desk lamps,2,33.21
+10071,2025-01-19,East,Desk lamps,1,28.89
+10072,2025-01-19,West,Desk lamps,1,29.68
+10073,2025-01-22,North,Notebooks,6,6.31
+10074,2025-01-22,West,Notebooks,5,6.36
+10075,2025-01-22,East,Backpacks,3,45.19
+10076,2025-01-22,North,Pens,13,1.77
+10077,2025-01-22,West,Pens,11,1.76
+10078,2025-01-22,South,Desk lamps,1,31.36
+10079,2025-01-22,East,Desk lamps,2,33.01
+10080,2025-01-25,North,Notebooks,5,6.4
+10081,2025-01-25,West,Notebooks,7,5.92
+10082,2025-01-25,North,Backpacks,4,43.73
+10083,2025-01-25,North,Pens,13,1.66
+10084,2025-01-25,West,Pens,9,1.88
+10085,2025-01-25,North,Desk lamps,1,32.8
+10086,2025-01-25,South,Desk lamps,2,30.87
+10087,2025-01-25,East,Desk lamps,1,30.33
+10088,2025-01-28,North,Notebooks,6,6.39
+10089,2025-01-28,South,Notebooks,7,6.46
+10090,2025-01-28,East,Notebooks,6,5.91
+10091,2025-01-28,East,Backpacks,3,48.81
+10092,2025-01-28,West,Backpacks,4,44.13
+10093,2025-01-28,North,Pens,20,1.69
+10094,2025-01-28,South,Pens,11,1.87
+10095,2025-01-28,North,Desk lamps,2,30.84
+10096,2025-01-28,South,Desk lamps,2,33.3
+10097,2025-01-31,North,Notebooks,6,6.69
+10098,2025-01-31,South,Notebooks,5,6.18
+10099,2025-01-31,North,Backpacks,4,44.92
+10100,2025-01-31,South,Backpacks,4,44.36
+10101,2025-01-31,East,Backpacks,4,45.4
+10102,2025-01-31,North,Pens,18,1.76
+10103,2025-01-31,South,Pens,14,1.69
+10104,2025-01-31,East,Pens,15,1.82
+10105,2025-01-31,North,Desk lamps,1,29.31
+10106,2025-01-31,East,Desk lamps,2,31.18
+10107,2025-02-03,North,Notebooks,3,6.81
+10108,2025-02-03,South,Notebooks,6,6.66
+10109,2025-02-03,North,Backpacks,4,44.13
+10110,2025-02-03,South,Backpacks,4,48.53
+10111,2025-02-03,East,Backpacks,4,49.26
+10112,2025-02-03,South,Pens,16,1.69
+10113,2025-02-03,East,Pens,12,1.74
+10114,2025-02-03,West,Pens,15,1.88
+10115,2025-02-03,South,Desk lamps,2,30.29
+10116,2025-02-03,East,Desk lamps,3,28.81
+10117,2025-02-03,West,Desk lamps,1,29.76
+10118,2025-02-06,North,Notebooks,6,5.85
+10119,2025-02-06,South,Notebooks,7,5.89
+10120,2025-02-06,East,Notebooks,6,6.15
+10121,2025-02-06,West,Notebooks,4,6.58
+10122,2025-02-06,West,Backpacks,3,45.55
+10123,2025-02-06,South,Pens,13,1.63
+10124,2025-02-06,West,Desk lamps,1,31.31
+10125,2025-02-09,North,Notebooks,7,6.66
+10126,2025-02-09,South,Backpacks,2,43.42
+10127,2025-02-09,East,Backpacks,3,49.22
+10128,2025-02-09,West,Pens,16,1.62
+10129,2025-02-09,East,Desk lamps,1,29.12
+10130,2025-02-12,North,Notebooks,5,5.92
+10131,2025-02-12,South,Notebooks,5,6.57
+10132,2025-02-12,West,Notebooks,5,6.22
+10133,2025-02-12,North,Backpacks,3,47.64
+10134,2025-02-12,East,Backpacks,2,44.26
+10135,2025-02-12,West,Backpacks,4,47.29
+10136,2025-02-12,North,Pens,11,1.64
+10137,2025-02-12,South,Pens,12,1.8
+10138,2025-02-12,East,Pens,9,1.76
+10139,2025-02-12,West,Pens,13,1.86
+10140,2025-02-12,North,Desk lamps,2,33.5
+10141,2025-02-12,East,Desk lamps,1,33.45
+10142,2025-02-12,West,Desk lamps,2,30.09
+10143,2025-02-15,North,Notebooks,7,6.42
+10144,2025-02-15,South,Notebooks,5,6.36
+10145,2025-02-15,West,Notebooks,6,6.71
+10146,2025-02-15,South,Backpacks,3,49.66
+10147,2025-02-15,East,Backpacks,4,46.74
+10148,2025-02-15,West,Backpacks,4,45.37
+10149,2025-02-15,North,Pens,13,1.85
+10150,2025-02-15,South,Pens,17,1.82
+10151,2025-02-15,West,Pens,20,1.86
+10152,2025-02-15,North,Desk lamps,1,30.59
+10153,2025-02-15,South,Desk lamps,2,30.53
+10154,2025-02-15,East,Desk lamps,2,30.12
+10155,2025-02-15,West,Desk lamps,3,30.17
+10156,2025-02-18,South,Notebooks,7,6.11
+10157,2025-02-18,East,Notebooks,6,6.78
+10158,2025-02-18,North,Pens,18,1.81
+10159,2025-02-18,South,Pens,14,1.82
+10160,2025-02-18,West,Pens,10,1.63
+10161,2025-02-18,South,Desk lamps,1,30.23
+10162,2025-02-21,North,Notebooks,6,6.49
+10163,2025-02-21,South,Notebooks,4,6.01
+10164,2025-02-21,East,Notebooks,5,6.05
+10165,2025-02-21,North,Backpacks,4,50.37
+10166,2025-02-21,South,Backpacks,6,44.21
+10167,2025-02-21,East,Backpacks,5,43.86
+10168,2025-02-21,West,Backpacks,4,45.06
+10169,2025-02-21,West,Pens,10,1.72
+10170,2025-02-21,North,Desk lamps,2,29.1
+10171,2025-02-21,South,Desk lamps,2,31.22
+10172,2025-02-24,North,Notebooks,5,6.11
+10173,2025-02-24,South,Notebooks,4,6.78
+10174,2025-02-24,North,Backpacks,4,43.43
+10175,2025-02-24,West,Backpacks,4,46.02
+10176,2025-02-24,North,Desk lamps,2,29.32
+10177,2025-02-24,South,Desk lamps,1,33.32
+10178,2025-02-27,South,Notebooks,5,6.39
+10179,2025-02-27,East,Notebooks,6,6.75
+10180,2025-02-27,North,Backpacks,3,44.12
+10181,2025-02-27,South,Backpacks,3,44.01
+10182,2025-02-27,East,Backpacks,2,46.98
+10183,2025-02-27,North,Pens,15,1.62
+10184,2025-02-27,South,Pens,19,1.74
+10185,2025-02-27,South,Desk lamps,2,33.41
+10186,2025-02-27,West,Desk lamps,2,28.9
+10187,2025-03-02,North,Notebooks,5,6.1
+10188,2025-03-02,West,Notebooks,4,5.88
+10189,2025-03-02,North,Backpacks,2,44.63
+10190,2025-03-02,West,Backpacks,5,44.68
+10191,2025-03-02,South,Pens,15,1.68
+10192,2025-03-02,West,Pens,12,1.88
+10193,2025-03-02,North,Desk lamps,2,30.8
+10194,2025-03-02,West,Desk lamps,2,30.69
+10195,2025-03-05,North,Notebooks,7,5.9
+10196,2025-03-05,South,Notebooks,6,6.23
+10197,2025-03-05,West,Backpacks,5,48.57
+10198,2025-03-05,North,Pens,22,1.8
+10199,2025-03-05,South,Pens,12,1.67
+10200,2025-03-05,East,Pens,17,1.7
+10201,2025-03-05,West,Pens,16,1.88
+10202,2025-03-05,North,Desk lamps,2,30.51
+10203,2025-03-05,West,Desk lamps,3,30.59
+10204,2025-03-08,South,Notebooks,6,6.21
+10205,2025-03-08,West,Notebooks,3,6.6
+10206,2025-03-08,North,Backpacks,5,43.45
+10207,2025-03-08,South,Backpacks,5,48.58
+10208,2025-03-08,West,Backpacks,4,45.16
+10209,2025-03-08,East,Pens,14,1.69
+10210,2025-03-08,West,Pens,11,1.82
+10211,2025-03-08,West,Desk lamps,2,33.39
+10212,2025-03-11,South,Notebooks,8,6.09
+10213,2025-03-11,East,Notebooks,2,6.03
+10214,2025-03-11,North,Pens,15,1.71
+10215,2025-03-11,South,Pens,15,1.67
+10216,2025-03-11,West,Pens,13,1.64
+10217,2025-03-11,North,Desk lamps,1,33.51
+10218,2025-03-11,West,Desk lamps,2,29.2
+10219,2025-03-14,North,Notebooks,3,6.29
+10220,2025-03-14,South,Notebooks,6,6.26
+10221,2025-03-14,West,Backpacks,5,47.28
+10222,2025-03-14,North,Pens,12,1.82
+10223,2025-03-14,South,Pens,14,1.66
+10224,2025-03-14,North,Desk lamps,2,30.7
+10225,2025-03-14,East,Desk lamps,2,31.94
+10226,2025-03-17,North,Notebooks,9,6.31
+10227,2025-03-17,North,Backpacks,4,44.56
+10228,2025-03-17,North,Pens,16,1.85
+10229,2025-03-17,South,Pens,14,1.88
+10230,2025-03-17,East,Pens,21,1.78
+10231,2025-03-17,North,Desk lamps,2,29.78
+10232,2025-03-17,South,Desk lamps,2,31.68
+10233,2025-03-17,West,Desk lamps,2,32.06
+10234,2025-03-20,North,Notebooks,6,6.15
+10235,2025-03-20,South,Notebooks,6,5.91
+10236,2025-03-20,East,Notebooks,4,6.24
+10237,2025-03-20,South,Backpacks,5,46.15
+10238,2025-03-20,East,Backpacks,5,45.41
+10239,2025-03-20,North,Pens,11,1.73
+10240,2025-03-20,West,Pens,13,1.67
+10241,2025-03-20,South,Desk lamps,3,30.83
+10242,2025-03-20,West,Desk lamps,2,33.04
+10243,2025-03-23,North,Notebooks,6,6.39
+10244,2025-03-23,West,Notebooks,6,6.46
+10245,2025-03-23,North,Backpacks,3,45.24
+10246,2025-03-23,South,Backpacks,4,49.86
+10247,2025-03-23,East,Backpacks,2,50.16
+10248,2025-03-23,West,Backpacks,4,44.11
+10249,2025-03-23,East,Pens,22,1.72
+10250,2025-03-23,East,Desk lamps,2,32.57
+10251,2025-03-23,West,Desk lamps,1,32.78
+10252,2025-03-26,North,Notebooks,7,6.06
+10253,2025-03-26,South,Notebooks,4,5.97
+10254,2025-03-26,East,Notebooks,6,6.56
+10255,2025-03-26,North,Backpacks,2,43.47
+10256,2025-03-26,East,Backpacks,3,47.52
+10257,2025-03-26,South,Pens,10,1.73
+10258,2025-03-26,West,Pens,17,1.74
+10259,2025-03-26,North,Desk lamps,1,29.93
+10260,2025-03-26,West,Desk lamps,1,29.66
+10261,2025-03-29,North,Notebooks,6,6.27
+10262,2025-03-29,South,Notebooks,6,6.28
+10263,2025-03-29,East,Notebooks,8,5.93
+10264,2025-03-29,South,Backpacks,4,43.59
+10265,2025-03-29,East,Backpacks,2,44.18
+10266,2025-03-29,West,Pens,20,1.89
+10267,2025-03-29,North,Desk lamps,3,29.59
+10268,2025-03-29,West,Desk lamps,2,30.48
+10269,2025-04-01,South,Notebooks,7,6.65
+10270,2025-04-01,East,Notebooks,5,6.34
+10271,2025-04-01,North,Backpacks,4,45.5
+10272,2025-04-01,South,Backpacks,6,44.51
+10273,2025-04-01,East,Backpacks,6,49.65
+10274,2025-04-01,West,Backpacks,4,48.85
+10275,2025-04-01,North,Pens,9,1.72
+10276,2025-04-01,South,Desk lamps,2,33.57
+10277,2025-04-01,West,Desk lamps,2,33.55
+10278,2025-04-04,South,Notebooks,5,6.6
+10279,2025-04-04,East,Notebooks,7,5.9
+10280,2025-04-04,North,Backpacks,6,47.8
+10281,2025-04-04,North,Pens,15,1.66
+10282,2025-04-04,East,Pens,14,1.76
+10283,2025-04-04,North,Desk lamps,2,28.91
+10284,2025-04-04,South,Desk lamps,3,30.5
+10285,2025-04-04,East,Desk lamps,2,31.6
+10286,2025-04-07,North,Notebooks,7,6.46
+10287,2025-04-07,South,Notebooks,8,6.09
+10288,2025-04-07,East,Notebooks,9,5.94
+10289,2025-04-07,East,Backpacks,4,47.84
+10290,2025-04-07,North,Pens,15,1.79
+10291,2025-04-07,South,Pens,20,1.69
+10292,2025-04-07,West,Pens,12,1.76
+10293,2025-04-07,North,Desk lamps,2,32.54
+10294,2025-04-07,South,Desk lamps,2,31.44
+10295,2025-04-07,West,Desk lamps,2,31.23
+10296,2025-04-10,East,Notebooks,8,6.15
+10297,2025-04-10,West,Notebooks,9,6.61
+10298,2025-04-10,South,Backpacks,5,49.28
+10299,2025-04-10,West,Backpacks,4,44.83
+10300,2025-04-10,North,Pens,10,1.68
+10301,2025-04-10,South,Pens,11,1.81
+10302,2025-04-10,North,Desk lamps,3,31.46
+10303,2025-04-10,South,Desk lamps,2,30.07
+10304,2025-04-13,North,Notebooks,4,6.71
+10305,2025-04-13,South,Notebooks,6,6.58
+10306,2025-04-13,North,Backpacks,5,49.54
+10307,2025-04-13,South,Backpacks,4,47.74
+10308,2025-04-13,South,Pens,22,1.85
+10309,2025-04-13,North,Desk lamps,2,30.28
+10310,2025-04-13,South,Desk lamps,1,31.79
+10311,2025-04-13,East,Desk lamps,2,28.93
+10312,2025-04-13,West,Desk lamps,2,33.26
+10313,2025-04-16,North,Notebooks,6,5.89
+10314,2025-04-16,South,Backpacks,4,47.45
+10315,2025-04-16,East,Backpacks,5,49.62
+10316,2025-04-16,West,Backpacks,2,49.45
+10317,2025-04-16,East,Pens,15,1.63
+10318,2025-04-19,North,Notebooks,7,5.95
+10319,2025-04-19,South,Notebooks,6,6.16
+10320,2025-04-19,East,Notebooks,5,5.87
+10321,2025-04-19,West,Notebooks,5,6.21
+10322,2025-04-19,North,Backpacks,6,50.14
+10323,2025-04-19,South,Backpacks,5,43.42
+10324,2025-04-19,East,Backpacks,3,46.34
+10325,2025-04-19,North,Pens,13,1.68
+10326,2025-04-19,East,Pens,10,1.84
+10327,2025-04-19,West,Pens,16,1.83
+10328,2025-04-19,South,Desk lamps,2,31.16
+10329,2025-04-19,East,Desk lamps,2,31.17
+10330,2025-04-19,West,Desk lamps,2,32.79
+10331,2025-04-22,North,Notebooks,7,6.06
+10332,2025-04-22,East,Notebooks,5,5.96
+10333,2025-04-22,North,Backpacks,5,48.87
+10334,2025-04-22,East,Backpacks,2,46.09
+10335,2025-04-22,West,Backpacks,5,49.6
+10336,2025-04-22,North,Pens,13,1.68
+10337,2025-04-22,South,Pens,18,1.72
+10338,2025-04-22,West,Pens,12,1.74
+10339,2025-04-22,North,Desk lamps,2,31.9
+10340,2025-04-22,South,Desk lamps,1,30.37
+10341,2025-04-22,East,Desk lamps,3,32.36
+10342,2025-04-22,West,Desk lamps,1,30.91
+10343,2025-04-25,East,Notebooks,3,6.08
+10344,2025-04-25,West,Notebooks,7,6.14
+10345,2025-04-25,East,Backpacks,5,45.55
+10346,2025-04-25,West,Backpacks,5,44.36
+10347,2025-04-25,North,Pens,18,1.82
+10348,2025-04-25,South,Pens,23,1.88
+10349,2025-04-25,East,Pens,6,1.83
+10350,2025-04-25,North,Desk lamps,3,29.74
+10351,2025-04-25,East,Desk lamps,2,28.96
+10352,2025-04-25,West,Desk lamps,3,32.6
+10353,2025-04-28,South,Notebooks,5,5.99
+10354,2025-04-28,West,Notebooks,5,6.57
+10355,2025-04-28,South,Backpacks,2,46.23
+10356,2025-04-28,East,Backpacks,3,48.4
+10357,2025-04-28,South,Desk lamps,2,29.27
+10358,2025-04-28,East,Desk lamps,3,32.56
+10359,2025-05-01,South,Notebooks,4,6.46
+10360,2025-05-01,East,Notebooks,7,6.51
+10361,2025-05-01,North,Backpacks,3,46.0
+10362,2025-05-01,South,Backpacks,3,50.22
+10363,2025-05-01,East,Backpacks,4,48.83
+10364,2025-05-01,North,Pens,13,1.65
+10365,2025-05-01,East,Pens,13,1.79
+10366,2025-05-01,North,Desk lamps,2,30.77
+10367,2025-05-01,East,Desk lamps,2,32.46
+10368,2025-05-01,West,Desk lamps,2,33.53
+10369,2025-05-04,North,Notebooks,7,6.24
+10370,2025-05-04,South,Notebooks,6,6.26
+10371,2025-05-04,East,Notebooks,6,6.11
+10372,2025-05-04,West,Notebooks,5,6.57
+10373,2025-05-04,South,Backpacks,5,46.02
+10374,2025-05-04,East,Backpacks,7,44.13
+10375,2025-05-04,East,Pens,12,1.88
+10376,2025-05-04,West,Pens,13,1.79
+10377,2025-05-04,East,Desk lamps,2,29.4
+10378,2025-05-07,North,Notebooks,8,6.68
+10379,2025-05-07,South,Notebooks,5,6.27
+10380,2025-05-07,East,Notebooks,7,5.85
+10381,2025-05-07,North,Backpacks,5,46.65
+10382,2025-05-07,South,Backpacks,6,47.79
+10383,2025-05-07,West,Backpacks,7,43.61
+10384,2025-05-07,West,Pens,11,1.84
+10385,2025-05-07,South,Desk lamps,4,31.95
+10386,2025-05-07,East,Desk lamps,3,29.29
+10387,2025-05-07,West,Desk lamps,3,30.46
+10388,2025-05-10,North,Notebooks,9,6.73
+10389,2025-05-10,East,Notebooks,8,6.61
+10390,2025-05-10,West,Backpacks,3,48.19
+10391,2025-05-10,North,Pens,14,1.86
+10392,2025-05-10,East,Pens,10,1.68
+10393,2025-05-10,West,Pens,13,1.75
+10394,2025-05-10,North,Desk lamps,2,31.16
+10395,2025-05-10,South,Desk lamps,1,28.83
+10396,2025-05-10,West,Desk lamps,2,31.5
+10397,2025-05-13,East,Notebooks,2,5.92
+10398,2025-05-13,South,Backpacks,6,47.59
+10399,2025-05-13,North,Pens,18,1.75
+10400,2025-05-13,East,Pens,13,1.81
+10401,2025-05-13,North,Desk lamps,3,31.08
+10402,2025-05-13,South,Desk lamps,2,32.5
+10403,2025-05-13,East,Desk lamps,2,31.46
+10404,2025-05-16,North,Notebooks,7,6.66
+10405,2025-05-16,South,Notebooks,5,6.34
+10406,2025-05-16,South,Backpacks,5,45.48
+10407,2025-05-16,East,Backpacks,3,48.85
+10408,2025-05-16,West,Backpacks,4,48.4
+10409,2025-05-16,South,Pens,17,1.62
+10410,2025-05-16,East,Pens,15,1.87
+10411,2025-05-19,South,Backpacks,4,48.69
+10412,2025-05-19,East,Backpacks,3,44.51
+10413,2025-05-19,West,Backpacks,5,47.92
+10414,2025-05-19,North,Pens,6,1.84
+10415,2025-05-19,West,Pens,13,1.71
+10416,2025-05-19,North,Desk lamps,3,31.88
+10417,2025-05-19,East,Desk lamps,2,29.37
+10418,2025-05-22,East,Notebooks,6,5.86
+10419,2025-05-22,West,Notebooks,3,6.81
+10420,2025-05-22,North,Backpacks,3,46.17
+10421,2025-05-22,South,Backpacks,4,44.29
+10422,2025-05-22,East,Backpacks,4,43.23
+10423,2025-05-22,North,Pens,15,1.85
+10424,2025-05-22,South,Pens,14,1.62
+10425,2025-05-22,West,Pens,14,1.63
+10426,2025-05-25,North,Notebooks,5,6.46
+10427,2025-05-25,East,Notebooks,7,6.79
+10428,2025-05-25,North,Backpacks,4,43.31
+10429,2025-05-25,West,Backpacks,4,44.4
+10430,2025-05-25,South,Pens,19,1.64
+10431,2025-05-25,East,Pens,10,1.8
+10432,2025-05-25,West,Pens,12,1.84
+10433,2025-05-25,North,Desk lamps,2,30.81
+10434,2025-05-25,South,Desk lamps,2,32.57
+10435,2025-05-28,South,Notebooks,10,6.54
+10436,2025-05-28,West,Notebooks,8,6.44
+10437,2025-05-28,West,Backpacks,2,45.91
+10438,2025-05-28,North,Desk lamps,3,28.81
+10439,2025-05-28,South,Desk lamps,2,32.72
+10440,2025-05-28,West,Desk lamps,3,32.8
+10441,2025-05-31,West,Notebooks,8,6.52
+10442,2025-05-31,South,Backpacks,3,43.81
+10443,2025-05-31,North,Pens,14,1.68
+10444,2025-05-31,West,Pens,6,1.68
+10445,2025-05-31,North,Desk lamps,2,31.01
+10446,2025-05-31,South,Desk lamps,1,32.67
+10447,2025-05-31,West,Desk lamps,1,33.05
+10448,2025-06-03,North,Notebooks,4,6.31
+10449,2025-06-03,East,Notebooks,6,6.53
+10450,2025-06-03,West,Notebooks,7,6.4
+10451,2025-06-03,North,Backpacks,4,43.52
+10452,2025-06-03,East,Backpacks,5,43.96
+10453,2025-06-03,South,Pens,11,1.76
+10454,2025-06-03,East,Pens,12,1.63
+10455,2025-06-03,South,Desk lamps,2,32.54
+10456,2025-06-03,East,Desk lamps,2,33.34
+10457,2025-06-06,East,Notebooks,7,6.03
+10458,2025-06-06,West,Notebooks,6,5.9
+10459,2025-06-06,East,Backpacks,8,43.66
+10460,2025-06-06,North,Pens,11,1.65
+10461,2025-06-06,East,Pens,9,1.88
+10462,2025-06-06,North,Desk lamps,2,30.95
+10463,2025-06-06,South,Desk lamps,5,29.86
+10464,2025-06-06,East,Desk lamps,2,30.03
+10465,2025-06-06,West,Desk lamps,4,32.82
+10466,2025-06-09,North,Notebooks,4,6.62
+10467,2025-06-09,North,Backpacks,6,49.96
+10468,2025-06-09,East,Backpacks,7,47.46
+10469,2025-06-09,North,Pens,13,1.65
+10470,2025-06-09,South,Pens,16,1.67
+10471,2025-06-09,East,Pens,17,1.62
+10472,2025-06-09,North,Desk lamps,4,28.97
+10473,2025-06-09,East,Desk lamps,4,33.07
+10474,2025-06-09,West,Desk lamps,2,30.95
+10475,2025-06-12,North,Notebooks,9,6.46
+10476,2025-06-12,South,Notebooks,5,6.18
+10477,2025-06-12,West,Notebooks,5,6.07
+10478,2025-06-12,North,Backpacks,4,48.34
+10479,2025-06-12,East,Backpacks,6,46.16
+10480,2025-06-12,West,Backpacks,4,45.15
+10481,2025-06-12,South,Pens,16,1.71
+10482,2025-06-12,West,Pens,17,1.88
+10483,2025-06-12,North,Desk lamps,4,29.81
+10484,2025-06-12,South,Desk lamps,2,30.17
+10485,2025-06-12,East,Desk lamps,3,33.56
+10486,2025-06-15,South,Notebooks,8,6.13
+10487,2025-06-15,West,Notebooks,6,6.8
+10488,2025-06-15,North,Backpacks,4,49.01
+10489,2025-06-15,South,Backpacks,5,49.19
+10490,2025-06-15,East,Backpacks,5,44.54
+10491,2025-06-15,West,Backpacks,6,47.31
+10492,2025-06-15,North,Pens,12,1.67
+10493,2025-06-15,West,Pens,15,1.78
+10494,2025-06-15,North,Desk lamps,3,30.11
+10495,2025-06-15,South,Desk lamps,2,32.7
+10496,2025-06-15,West,Desk lamps,2,29.12
+10497,2025-06-18,South,Notebooks,6,6.64
+10498,2025-06-18,East,Notebooks,6,6.67
+10499,2025-06-18,North,Backpacks,8,46.63
+10500,2025-06-18,East,Backpacks,5,44.54
+10501,2025-06-18,North,Pens,16,1.78
+10502,2025-06-18,South,Pens,17,1.76
+10503,2025-06-18,East,Pens,12,1.81
+10504,2025-06-18,South,Desk lamps,3,32.21
+10505,2025-06-18,East,Desk lamps,3,32.99
+10506,2025-06-21,North,Notebooks,6,6.35
+10507,2025-06-21,South,Notebooks,6,6.79
+10508,2025-06-21,East,Notebooks,6,6.03
+10509,2025-06-21,West,Notebooks,6,5.88
+10510,2025-06-21,North,Backpacks,7,48.23
+10511,2025-06-21,South,Backpacks,7,47.35
+10512,2025-06-21,East,Backpacks,5,48.26
+10513,2025-06-21,West,Backpacks,6,43.53
+10514,2025-06-21,North,Pens,10,1.75
+10515,2025-06-21,South,Pens,13,1.73
+10516,2025-06-21,East,Pens,16,1.78
+10517,2025-06-21,North,Desk lamps,2,29.59
+10518,2025-06-21,West,Desk lamps,2,30.82
+10519,2025-06-24,South,Notebooks,3,6.61
+10520,2025-06-24,East,Notebooks,9,6.08
+10521,2025-06-24,West,Notebooks,2,6.63
+10522,2025-06-24,West,Backpacks,6,46.93
+10523,2025-06-24,East,Pens,9,1.72
+10524,2025-06-24,West,Pens,16,1.64
+10525,2025-06-24,North,Desk lamps,3,29.47
+10526,2025-06-27,North,Backpacks,5,47.82
+10527,2025-06-27,South,Backpacks,4,47.1
+10528,2025-06-27,North,Pens,11,1.76
+10529,2025-06-27,South,Pens,17,1.7
+10530,2025-06-27,West,Pens,13,1.78
+10531,2025-06-27,South,Desk lamps,3,31.36
+10532,2025-06-27,East,Desk lamps,4,29.39
+10533,2025-06-27,West,Desk lamps,2,30.18
+10534,2025-06-30,North,Notebooks,8,5.94
+10535,2025-06-30,South,Notebooks,7,6.41
+10536,2025-06-30,West,Notebooks,4,6.54
+10537,2025-06-30,North,Backpacks,3,46.58
+10538,2025-06-30,South,Backpacks,4,44.94
+10539,2025-06-30,East,Backpacks,4,47.42
+10540,2025-06-30,West,Backpacks,5,45.74
+10541,2025-06-30,South,Pens,10,1.7
+10542,2025-06-30,West,Pens,12,1.83
+10543,2025-06-30,North,Desk lamps,4,30.91
+10544,2025-06-30,South,Desk lamps,3,30.66
+10545,2025-06-30,East,Desk lamps,3,29.88
+10546,2025-07-03,South,Notebooks,5,6.18
+10547,2025-07-03,East,Notebooks,5,6.68
+10548,2025-07-03,North,Backpacks,3,48.52
+10549,2025-07-03,West,Backpacks,6,49.79
+10550,2025-07-03,North,Pens,8,1.86
+10551,2025-07-03,South,Pens,14,1.75
+10552,2025-07-03,North,Desk lamps,2,32.56
+10553,2025-07-03,West,Desk lamps,2,32.27
+10554,2025-07-06,North,Notebooks,7,6.23
+10555,2025-07-06,East,Notebooks,5,6.68
+10556,2025-07-06,West,Notebooks,9,6.28
+10557,2025-07-06,North,Backpacks,5,47.34
+10558,2025-07-06,East,Backpacks,6,49.83
+10559,2025-07-06,West,Backpacks,7,50.1
+10560,2025-07-06,North,Pens,8,1.74
+10561,2025-07-06,East,Pens,18,1.75
+10562,2025-07-06,South,Desk lamps,3,33.59
+10563,2025-07-06,East,Desk lamps,2,30.67
+10564,2025-07-06,West,Desk lamps,3,31.65
+10565,2025-07-09,North,Notebooks,9,6.36
+10566,2025-07-09,South,Notebooks,5,6.22
+10567,2025-07-09,East,Notebooks,4,6.71
+10568,2025-07-09,North,Backpacks,4,46.37
+10569,2025-07-09,West,Backpacks,3,44.43
+10570,2025-07-09,North,Pens,12,1.88
+10571,2025-07-09,East,Pens,19,1.81
+10572,2025-07-09,East,Desk lamps,4,29.55
+10573,2025-07-09,West,Desk lamps,2,29.7
+10574,2025-07-12,North,Notebooks,6,6.46
+10575,2025-07-12,East,Notebooks,9,5.89
+10576,2025-07-12,West,Notebooks,6,6.62
+10577,2025-07-12,North,Backpacks,5,45.39
+10578,2025-07-12,North,Pens,13,1.75
+10579,2025-07-12,East,Pens,11,1.89
+10580,2025-07-12,North,Desk lamps,2,29.38
+10581,2025-07-12,South,Desk lamps,3,29.28
+10582,2025-07-12,East,Desk lamps,3,31.31
+10583,2025-07-15,East,Notebooks,9,6.16
+10584,2025-07-15,North,Backpacks,5,44.42
+10585,2025-07-15,South,Backpacks,8,47.39
+10586,2025-07-15,East,Backpacks,7,46.44
+10587,2025-07-15,West,Backpacks,8,47.4
+10588,2025-07-15,South,Pens,16,1.79
+10589,2025-07-15,East,Pens,21,1.85
+10590,2025-07-15,West,Pens,16,1.86
+10591,2025-07-15,South,Desk lamps,1,31.18
+10592,2025-07-15,West,Desk lamps,2,30.67
+10593,2025-07-18,South,Notebooks,5,6.32
+10594,2025-07-18,West,Notebooks,9,6.02
+10595,2025-07-18,North,Backpacks,7,45.29
+10596,2025-07-18,East,Backpacks,9,47.04
+10597,2025-07-18,West,Backpacks,5,44.09
+10598,2025-07-18,South,Pens,14,1.69
+10599,2025-07-18,East,Pens,13,1.63
+10600,2025-07-18,North,Desk lamps,4,29.55
+10601,2025-07-18,East,Desk lamps,3,29.41
+10602,2025-07-18,West,Desk lamps,5,32.81
+10603,2025-07-21,South,Notebooks,5,6.22
+10604,2025-07-21,West,Notebooks,8,6.78
+10605,2025-07-21,North,Backpacks,5,44.14
+10606,2025-07-21,East,Backpacks,7,49.68
+10607,2025-07-21,North,Pens,14,1.68
+10608,2025-07-21,East,Pens,18,1.76
+10609,2025-07-21,West,Pens,13,1.72
+10610,2025-07-21,East,Desk lamps,5,30.67
+10611,2025-07-21,West,Desk lamps,4,30.34
+10612,2025-07-24,South,Notebooks,9,6.4
+10613,2025-07-24,East,Notebooks,5,5.91
+10614,2025-07-24,West,Notebooks,6,6.07
+10615,2025-07-24,North,Backpacks,5,46.1
+10616,2025-07-24,South,Pens,11,1.69
+10617,2025-07-24,East,Pens,11,1.71
+10618,2025-07-24,West,Pens,9,1.8
+10619,2025-07-24,South,Desk lamps,4,31.82
+10620,2025-07-24,East,Desk lamps,2,29.35
+10621,2025-07-27,East,Notebooks,7,6.04
+10622,2025-07-27,West,Notebooks,7,6.22
+10623,2025-07-27,North,Backpacks,4,44.49
+10624,2025-07-27,North,Pens,18,1.74
+10625,2025-07-27,East,Pens,20,1.83
+10626,2025-07-27,West,Pens,14,1.63
+10627,2025-07-27,East,Desk lamps,3,32.6
+10628,2025-07-27,West,Desk lamps,3,33.19
+10629,2025-07-30,South,Notebooks,6,6.58
+10630,2025-07-30,West,Notebooks,5,5.94
+10631,2025-07-30,South,Backpacks,7,48.52
+10632,2025-07-30,North,Pens,11,1.63
+10633,2025-07-30,East,Pens,6,1.65
+10634,2025-07-30,North,Desk lamps,3,32.17
+10635,2025-07-30,East,Desk lamps,1,31.86
+10636,2025-07-30,West,Desk lamps,2,30.0
+10637,2025-08-02,North,Notebooks,5,6.05
+10638,2025-08-02,South,Notebooks,8,5.98
+10639,2025-08-02,North,Backpacks,6,46.4
+10640,2025-08-02,East,Backpacks,7,45.36
+10641,2025-08-02,North,Pens,11,1.84
+10642,2025-08-02,South,Pens,12,1.83
+10643,2025-08-02,East,Pens,11,1.74
+10644,2025-08-02,South,Desk lamps,2,30.19
+10645,2025-08-02,East,Desk lamps,3,30.15
+10646,2025-08-02,West,Desk lamps,4,32.17
+10647,2025-08-05,North,Notebooks,8,6.31
+10648,2025-08-05,South,Notebooks,7,6.01
+10649,2025-08-05,East,Notebooks,12,6.58
+10650,2025-08-05,West,Notebooks,7,6.55
+10651,2025-08-05,East,Backpacks,4,44.57
+10652,2025-08-05,West,Backpacks,6,43.26
+10653,2025-08-05,South,Desk lamps,3,28.93
+10654,2025-08-08,North,Notebooks,7,6.03
+10655,2025-08-08,North,Backpacks,6,48.54
+10656,2025-08-08,South,Backpacks,3,44.53
+10657,2025-08-08,West,Backpacks,4,45.86
+10658,2025-08-08,South,Pens,17,1.63
+10659,2025-08-11,North,Notebooks,5,6.14
+10660,2025-08-11,East,Notebooks,6,6.52
+10661,2025-08-11,West,Notebooks,2,5.94
+10662,2025-08-11,North,Backpacks,7,46.36
+10663,2025-08-11,South,Backpacks,5,49.25
+10664,2025-08-11,North,Pens,13,1.7
+10665,2025-08-11,East,Pens,11,1.74
+10666,2025-08-11,East,Desk lamps,4,30.22
+10667,2025-08-11,West,Desk lamps,3,29.74
+10668,2025-08-14,North,Notebooks,6,6.17
+10669,2025-08-14,South,Notebooks,10,6.69
+10670,2025-08-14,East,Backpacks,5,48.07
+10671,2025-08-14,North,Pens,6,1.75
+10672,2025-08-14,East,Pens,10,1.71
+10673,2025-08-14,North,Desk lamps,4,30.95
+10674,2025-08-14,South,Desk lamps,5,31.97
+10675,2025-08-14,East,Desk lamps,3,31.34
+10676,2025-08-17,North,Notebooks,6,5.96
+10677,2025-08-17,South,Notebooks,8,5.96
+10678,2025-08-17,West,Notebooks,5,5.94
+10679,2025-08-17,North,Backpacks,5,47.19
+10680,2025-08-17,South,Backpacks,7,47.32
+10681,2025-08-17,East,Backpacks,4,43.78
+10682,2025-08-17,West,Backpacks,5,43.73
+10683,2025-08-17,North,Pens,16,1.81
+10684,2025-08-17,East,Pens,10,1.89
+10685,2025-08-17,North,Desk lamps,4,29.62
+10686,2025-08-20,North,Notebooks,5,6.61
+10687,2025-08-20,South,Notebooks,7,5.86
+10688,2025-08-20,West,Notebooks,8,6.14
+10689,2025-08-20,South,Backpacks,7,49.48
+10690,2025-08-20,South,Pens,10,1.82
+10691,2025-08-20,East,Pens,14,1.84
+10692,2025-08-20,West,Pens,8,1.72
+10693,2025-08-20,West,Desk lamps,3,31.43
+10694,2025-08-23,South,Notebooks,6,6.75
+10695,2025-08-23,West,Notebooks,7,6.67
+10696,2025-08-23,South,Backpacks,7,43.35
+10697,2025-08-23,East,Backpacks,6,47.19
+10698,2025-08-23,West,Backpacks,5,48.15
+10699,2025-08-23,North,Pens,18,1.77
+10700,2025-08-23,North,Desk lamps,5,30.44
+10701,2025-08-23,South,Desk lamps,1,32.64
+10702,2025-08-23,East,Desk lamps,3,29.67
+10703,2025-08-26,South,Notebooks,5,6.67
+10704,2025-08-26,East,Notebooks,7,6.7
+10705,2025-08-26,North,Backpacks,5,49.64
+10706,2025-08-26,East,Backpacks,6,44.42
+10707,2025-08-26,West,Backpacks,4,45.99
+10708,2025-08-26,North,Pens,14,1.62
+10709,2025-08-26,East,Pens,17,1.89
+10710,2025-08-26,West,Pens,14,1.66
+10711,2025-08-26,South,Desk lamps,3,30.06
+10712,2025-08-26,West,Desk lamps,5,33.39
+10713,2025-08-29,South,Notebooks,4,6.7
+10714,2025-08-29,South,Backpacks,5,45.23
+10715,2025-08-29,East,Pens,14,1.76
+10716,2025-08-29,North,Desk lamps,2,31.44
+10717,2025-08-29,South,Desk lamps,4,30.35
+10718,2025-08-29,West,Desk lamps,4,30.56
+10719,2025-09-01,North,Notebooks,7,5.98
+10720,2025-09-01,South,Notebooks,8,6.7
+10721,2025-09-01,East,Notebooks,4,6.14
+10722,2025-09-01,West,Notebooks,7,5.91
+10723,2025-09-01,North,Backpacks,5,47.17
+10724,2025-09-01,East,Backpacks,8,49.83
+10725,2025-09-01,North,Pens,15,1.89
+10726,2025-09-01,South,Pens,17,1.83
+10727,2025-09-01,East,Pens,14,1.75
+10728,2025-09-01,North,Desk lamps,3,30.04
+10729,2025-09-01,South,Desk lamps,4,32.18
+10730,2025-09-01,East,Desk lamps,5,30.72
+10731,2025-09-01,West,Desk lamps,2,31.91
+10732,2025-09-04,North,Notebooks,4,6.57
+10733,2025-09-04,West,Notebooks,8,6.18
+10734,2025-09-04,North,Backpacks,3,44.55
+10735,2025-09-04,South,Backpacks,7,49.84
+10736,2025-09-04,East,Backpacks,4,45.55
+10737,2025-09-04,South,Pens,12,1.64
+10738,2025-09-04,East,Pens,11,1.63
+10739,2025-09-04,North,Desk lamps,2,30.03
+10740,2025-09-04,South,Desk lamps,4,28.87
+10741,2025-09-07,South,Notebooks,4,6.17
+10742,2025-09-07,East,Notebooks,5,6.0
+10743,2025-09-07,West,Notebooks,7,6.64
+10744,2025-09-07,North,Backpacks,5,47.08
+10745,2025-09-07,South,Pens,13,1.81
+10746,2025-09-07,North,Desk lamps,3,32.51
+10747,2025-09-07,East,Desk lamps,4,33.32
+10748,2025-09-07,West,Desk lamps,5,28.84
+10749,2025-09-10,North,Notebooks,5,6.2
+10750,2025-09-10,East,Notebooks,4,6.59
+10751,2025-09-10,West,Notebooks,7,5.91
+10752,2025-09-10,North,Backpacks,6,47.2
+10753,2025-09-10,South,Backpacks,7,44.28
+10754,2025-09-10,East,Backpacks,5,48.51
+10755,2025-09-10,North,Pens,19,1.69
+10756,2025-09-10,East,Pens,14,1.79
+10757,2025-09-10,West,Pens,15,1.71
+10758,2025-09-10,South,Desk lamps,3,32.32
+10759,2025-09-10,East,Desk lamps,3,32.95
+10760,2025-09-10,West,Desk lamps,3,31.51
+10761,2025-09-13,North,Notebooks,10,6.46
+10762,2025-09-13,South,Notebooks,4,6.1
+10763,2025-09-13,East,Notebooks,5,6.05
+10764,2025-09-13,South,Backpacks,6,50.36
+10765,2025-09-13,East,Backpacks,5,49.41
+10766,2025-09-13,North,Pens,12,1.82
+10767,2025-09-13,East,Pens,11,1.86
+10768,2025-09-13,West,Pens,17,1.8
+10769,2025-09-13,South,Desk lamps,2,29.81
+10770,2025-09-13,West,Desk lamps,3,32.54
+10771,2025-09-16,South,Notebooks,10,6.14
+10772,2025-09-16,East,Notebooks,2,5.96
+10773,2025-09-16,North,Backpacks,7,48.5
+10774,2025-09-16,South,Backpacks,5,44.41
+10775,2025-09-16,West,Backpacks,4,48.36
+10776,2025-09-16,East,Pens,20,1.68
+10777,2025-09-16,South,Desk lamps,3,30.87
+10778,2025-09-16,East,Desk lamps,4,28.9
+10779,2025-09-19,North,Notebooks,7,6.33
+10780,2025-09-19,South,Notebooks,6,6.27
+10781,2025-09-19,East,Notebooks,6,6.57
+10782,2025-09-19,West,Notebooks,6,5.96
+10783,2025-09-19,North,Backpacks,2,45.72
+10784,2025-09-19,South,Backpacks,6,50.17
+10785,2025-09-19,North,Pens,15,1.64
+10786,2025-09-19,South,Pens,16,1.76
+10787,2025-09-19,East,Pens,10,1.62
+10788,2025-09-19,South,Desk lamps,3,31.43
+10789,2025-09-22,East,Notebooks,6,6.8
+10790,2025-09-22,West,Notebooks,8,6.23
+10791,2025-09-22,North,Backpacks,9,43.24
+10792,2025-09-22,West,Backpacks,10,47.6
+10793,2025-09-22,North,Pens,13,1.65
+10794,2025-09-22,North,Desk lamps,4,32.13
+10795,2025-09-22,South,Desk lamps,3,30.31
+10796,2025-09-22,West,Desk lamps,3,32.38
+10797,2025-09-25,South,Notebooks,2,6.08
+10798,2025-09-25,North,Backpacks,3,48.33
+10799,2025-09-25,South,Backpacks,4,48.08
+10800,2025-09-25,East,Backpacks,6,47.73
+10801,2025-09-25,West,Backpacks,6,45.11
+10802,2025-09-25,South,Pens,18,1.81
+10803,2025-09-25,East,Pens,11,1.66
+10804,2025-09-25,North,Desk lamps,4,31.31
+10805,2025-09-25,South,Desk lamps,4,29.63
+10806,2025-09-25,West,Desk lamps,3,31.87
+10807,2025-09-28,West,Notebooks,4,6.65
+10808,2025-09-28,North,Backpacks,8,44.31
+10809,2025-09-28,South,Backpacks,7,48.98
+10810,2025-09-28,East,Backpacks,7,46.46
+10811,2025-09-28,West,Backpacks,2,48.2
+10812,2025-09-28,North,Pens,21,1.75
+10813,2025-09-28,West,Pens,12,1.76
+10814,2025-09-28,North,Desk lamps,3,30.58
+10815,2025-09-28,South,Desk lamps,4,29.76
+10816,2025-09-28,West,Desk lamps,4,29.66
+10817,2025-10-01,South,Notebooks,6,6.66
+10818,2025-10-01,East,Notebooks,8,6.47
+10819,2025-10-01,North,Backpacks,4,47.65
+10820,2025-10-01,South,Backpacks,8,43.52
+10821,2025-10-01,East,Backpacks,4,45.33
+10822,2025-10-01,West,Backpacks,8,47.87
+10823,2025-10-01,South,Pens,10,1.87
+10824,2025-10-01,East,Pens,16,1.88
+10825,2025-10-01,North,Desk lamps,4,29.14
+10826,2025-10-01,East,Desk lamps,3,31.32
+10827,2025-10-01,West,Desk lamps,6,28.92
+10828,2025-10-04,South,Notebooks,5,6.3
+10829,2025-10-04,West,Notebooks,3,6.28
+10830,2025-10-04,North,Backpacks,7,46.88
+10831,2025-10-04,North,Pens,18,1.77
+10832,2025-10-04,West,Pens,15,1.68
+10833,2025-10-04,North,Desk lamps,4,29.22
+10834,2025-10-04,West,Desk lamps,4,32.07
+10835,2025-10-07,South,Notebooks,9,6.26
+10836,2025-10-07,East,Backpacks,7,45.61
+10837,2025-10-07,West,Backpacks,11,45.18
+10838,2025-10-07,North,Pens,14,1.7
+10839,2025-10-07,South,Pens,16,1.76
+10840,2025-10-07,East,Pens,10,1.63
+10841,2025-10-07,West,Pens,17,1.85
+10842,2025-10-07,North,Desk lamps,3,29.77
+10843,2025-10-07,South,Desk lamps,3,31.03
+10844,2025-10-07,East,Desk lamps,4,31.6
+10845,2025-10-07,West,Desk lamps,4,33.21
+10846,2025-10-10,South,Notebooks,6,6.16
+10847,2025-10-10,East,Notebooks,5,6.17
+10848,2025-10-10,West,Notebooks,8,6.63
+10849,2025-10-10,North,Backpacks,6,47.46
+10850,2025-10-10,South,Backpacks,3,49.93
+10851,2025-10-10,East,Backpacks,7,46.32
+10852,2025-10-10,North,Pens,12,1.85
+10853,2025-10-10,South,Pens,11,1.87
+10854,2025-10-10,North,Desk lamps,4,32.03
+10855,2025-10-10,East,Desk lamps,5,29.5
+10856,2025-10-13,North,Notebooks,10,5.95
+10857,2025-10-13,South,Notebooks,8,6.25
+10858,2025-10-13,West,Notebooks,2,6.73
+10859,2025-10-13,South,Backpacks,9,43.5
+10860,2025-10-13,West,Backpacks,7,44.88
+10861,2025-10-13,South,Pens,11,1.87
+10862,2025-10-13,East,Pens,12,1.85
+10863,2025-10-13,West,Pens,16,1.73
+10864,2025-10-13,North,Desk lamps,1,30.62
+10865,2025-10-13,East,Desk lamps,4,31.03
+10866,2025-10-16,North,Notebooks,6,6.51
+10867,2025-10-16,South,Notebooks,7,6.75
+10868,2025-10-16,North,Backpacks,5,45.29
+10869,2025-10-16,South,Backpacks,6,49.89
+10870,2025-10-16,East,Backpacks,4,46.69
+10871,2025-10-16,South,Pens,15,1.69
+10872,2025-10-16,North,Desk lamps,5,33.24
+10873,2025-10-16,South,Desk lamps,2,30.45
+10874,2025-10-19,North,Notebooks,4,6.17
+10875,2025-10-19,South,Notebooks,7,6.02
+10876,2025-10-19,West,Notebooks,10,5.92
+10877,2025-10-19,South,Backpacks,3,47.49
+10878,2025-10-19,East,Backpacks,5,43.44
+10879,2025-10-19,West,Backpacks,8,44.15
+10880,2025-10-19,South,Pens,16,1.72
+10881,2025-10-19,West,Pens,17,1.71
+10882,2025-10-19,East,Desk lamps,7,29.52
+10883,2025-10-19,West,Desk lamps,5,31.18
+10884,2025-10-22,North,Notebooks,6,5.96
+10885,2025-10-22,South,Notebooks,8,6.34
+10886,2025-10-22,East,Notebooks,9,6.04
+10887,2025-10-22,West,Notebooks,7,6.08
+10888,2025-10-22,South,Backpacks,7,49.61
+10889,2025-10-22,East,Backpacks,8,48.9
+10890,2025-10-22,South,Pens,12,1.82
+10891,2025-10-22,East,Pens,13,1.73
+10892,2025-10-22,West,Pens,14,1.7
+10893,2025-10-22,South,Desk lamps,3,31.66
+10894,2025-10-25,North,Notebooks,6,6.09
+10895,2025-10-25,West,Notebooks,5,6.64
+10896,2025-10-25,North,Backpacks,5,49.04
+10897,2025-10-25,South,Backpacks,6,49.97
+10898,2025-10-25,East,Backpacks,6,46.13
+10899,2025-10-25,West,Backpacks,6,48.09
+10900,2025-10-25,North,Pens,19,1.71
+10901,2025-10-25,South,Pens,14,1.71
+10902,2025-10-25,South,Desk lamps,5,31.19
+10903,2025-10-28,East,Notebooks,4,6.62
+10904,2025-10-28,West,Notebooks,4,6.55
+10905,2025-10-28,North,Backpacks,9,48.04
+10906,2025-10-28,East,Backpacks,10,49.16
+10907,2025-10-28,South,Desk lamps,5,32.98
+10908,2025-10-28,East,Desk lamps,2,33.41
+10909,2025-10-28,West,Desk lamps,5,33.45
+10910,2025-10-31,South,Notebooks,6,6.67
+10911,2025-10-31,East,Notebooks,7,6.08
+10912,2025-10-31,West,Notebooks,9,6.74
+10913,2025-10-31,East,Backpacks,7,48.12
+10914,2025-10-31,South,Pens,7,1.64
+10915,2025-10-31,North,Desk lamps,2,32.61
+10916,2025-10-31,South,Desk lamps,3,31.15
+10917,2025-10-31,East,Desk lamps,6,30.81
+10918,2025-11-03,North,Notebooks,9,6.18
+10919,2025-11-03,South,Notebooks,5,6.45
+10920,2025-11-03,East,Notebooks,10,5.94
+10921,2025-11-03,West,Notebooks,6,6.49
+10922,2025-11-03,South,Backpacks,5,48.12
+10923,2025-11-03,East,Backpacks,7,45.15
+10924,2025-11-03,North,Pens,11,1.68
+10925,2025-11-03,North,Desk lamps,1,31.23
+10926,2025-11-03,East,Desk lamps,5,32.79
+10927,2025-11-03,West,Desk lamps,5,29.64
+10928,2025-11-06,South,Notebooks,7,6.64
+10929,2025-11-06,East,Notebooks,6,6.39
+10930,2025-11-06,North,Backpacks,7,45.91
+10931,2025-11-06,North,Pens,10,1.88
+10932,2025-11-06,South,Pens,10,1.8
+10933,2025-11-06,West,Pens,8,1.86
+10934,2025-11-06,North,Desk lamps,4,30.55
+10935,2025-11-06,East,Desk lamps,6,31.48
+10936,2025-11-06,West,Desk lamps,3,32.41
+10937,2025-11-09,West,Notebooks,6,6.78
+10938,2025-11-09,South,Backpacks,8,47.43
+10939,2025-11-09,West,Backpacks,4,47.82
+10940,2025-11-09,North,Pens,17,1.83
+10941,2025-11-09,South,Pens,10,1.88
+10942,2025-11-09,South,Desk lamps,4,33.42
+10943,2025-11-12,North,Notebooks,8,6.66
+10944,2025-11-12,East,Notebooks,9,5.99
+10945,2025-11-12,West,Notebooks,8,6.57
+10946,2025-11-12,North,Backpacks,6,45.45
+10947,2025-11-12,South,Backpacks,6,50.16
+10948,2025-11-12,West,Backpacks,8,45.43
+10949,2025-11-12,South,Pens,11,1.65
+10950,2025-11-12,East,Pens,16,1.73
+10951,2025-11-12,West,Pens,16,1.68
+10952,2025-11-12,South,Desk lamps,4,32.82
+10953,2025-11-15,North,Notebooks,9,6.31
+10954,2025-11-15,North,Backpacks,9,45.81
+10955,2025-11-15,East,Backpacks,6,45.07
+10956,2025-11-15,North,Pens,18,1.84
+10957,2025-11-15,East,Pens,16,1.69
+10958,2025-11-15,West,Pens,12,1.77
+10959,2025-11-15,East,Desk lamps,5,30.27
+10960,2025-11-18,North,Backpacks,6,49.97
+10961,2025-11-18,East,Backpacks,4,45.72
+10962,2025-11-18,West,Backpacks,9,49.48
+10963,2025-11-18,North,Pens,8,1.86
+10964,2025-11-18,South,Pens,12,1.71
+10965,2025-11-18,East,Pens,10,1.85
+10966,2025-11-18,South,Desk lamps,5,31.55
+10967,2025-11-18,East,Desk lamps,6,32.82
+10968,2025-11-18,West,Desk lamps,3,32.02
+10969,2025-11-21,South,Notebooks,10,6.57
+10970,2025-11-21,South,Backpacks,4,48.27
+10971,2025-11-21,North,Pens,17,1.84
+10972,2025-11-21,South,Pens,15,1.68
+10973,2025-11-21,East,Pens,17,1.88
+10974,2025-11-21,North,Desk lamps,6,32.16
+10975,2025-11-21,South,Desk lamps,5,28.82
+10976,2025-11-21,West,Desk lamps,4,30.12
+10977,2025-11-24,North,Notebooks,5,6.64
+10978,2025-11-24,South,Notebooks,8,6.66
+10979,2025-11-24,East,Notebooks,7,6.18
+10980,2025-11-24,West,Notebooks,9,6.4
+10981,2025-11-24,North,Backpacks,7,49.24
+10982,2025-11-24,East,Backpacks,5,43.42
+10983,2025-11-24,North,Pens,10,1.64
+10984,2025-11-24,North,Desk lamps,5,31.26
+10985,2025-11-24,East,Desk lamps,8,32.66
+10986,2025-11-27,North,Notebooks,2,6.81
+10987,2025-11-27,South,Notebooks,6,6.29
+10988,2025-11-27,North,Backpacks,7,45.66
+10989,2025-11-27,South,Backpacks,5,44.6
+10990,2025-11-27,West,Backpacks,7,46.36
+10991,2025-11-27,North,Pens,12,1.69
+10992,2025-11-30,South,Notebooks,6,6.05
+10993,2025-11-30,East,Notebooks,9,6.46
+10994,2025-11-30,West,Notebooks,5,6.2
+10995,2025-11-30,North,Backpacks,3,45.4
+10996,2025-11-30,South,Backpacks,3,44.46
+10997,2025-11-30,East,Backpacks,9,46.48
+10998,2025-11-30,West,Backpacks,5,43.97
+10999,2025-11-30,North,Pens,14,1.89
+11000,2025-11-30,West,Pens,9,1.84
+11001,2025-11-30,North,Desk lamps,6,31.24
+11002,2025-11-30,South,Desk lamps,6,30.01
+11003,2025-11-30,East,Desk lamps,6,33.34
+11004,2025-12-03,North,Notebooks,5,6.56
+11005,2025-12-03,South,Notebooks,8,5.98
+11006,2025-12-03,East,Notebooks,4,6.06
+11007,2025-12-03,North,Backpacks,11,48.86
+11008,2025-12-03,South,Backpacks,7,43.51
+11009,2025-12-03,West,Backpacks,9,47.7
+11010,2025-12-03,South,Pens,14,1.79
+11011,2025-12-03,East,Pens,13,1.72
+11012,2025-12-03,West,Pens,20,1.78
+11013,2025-12-03,North,Desk lamps,6,31.61
+11014,2025-12-03,West,Desk lamps,7,29.12
+11015,2025-12-06,South,Notebooks,5,6.51
+11016,2025-12-06,West,Notebooks,7,6.48
+11017,2025-12-06,South,Backpacks,10,47.51
+11018,2025-12-06,East,Backpacks,10,44.92
+11019,2025-12-06,North,Pens,8,1.84
+11020,2025-12-06,West,Pens,17,1.65
+11021,2025-12-06,East,Desk lamps,6,33.27
+11022,2025-12-06,West,Desk lamps,6,32.03
+11023,2025-12-09,West,Notebooks,7,6.59
+11024,2025-12-09,North,Backpacks,7,50.21
+11025,2025-12-09,East,Backpacks,7,46.89
+11026,2025-12-09,West,Backpacks,6,48.87
+11027,2025-12-09,East,Pens,15,1.84
+11028,2025-12-09,West,Pens,9,1.79
+11029,2025-12-09,East,Desk lamps,7,30.2
+11030,2025-12-09,West,Desk lamps,6,28.84
+11031,2025-12-12,South,Notebooks,9,6.3
+11032,2025-12-12,East,Notebooks,4,6.48
+11033,2025-12-12,West,Notebooks,6,6.8
+11034,2025-12-12,North,Backpacks,7,45.74
+11035,2025-12-12,South,Backpacks,7,49.31
+11036,2025-12-12,East,Backpacks,3,45.85
+11037,2025-12-12,West,Backpacks,7,47.57
+11038,2025-12-12,East,Pens,11,1.64
+11039,2025-12-12,West,Pens,11,1.76
+11040,2025-12-12,North,Desk lamps,3,30.76
+11041,2025-12-15,South,Backpacks,6,46.3
+11042,2025-12-15,West,Backpacks,4,49.99
+11043,2025-12-15,North,Pens,12,1.7
+11044,2025-12-15,South,Pens,10,1.71
+11045,2025-12-15,East,Pens,4,1.8
+11046,2025-12-18,North,Notebooks,9,6.09
+11047,2025-12-18,South,Notebooks,8,6.71
+11048,2025-12-18,West,Notebooks,7,6.6
+11049,2025-12-18,West,Backpacks,10,45.46
+11050,2025-12-18,South,Pens,17,1.77
+11051,2025-12-18,West,Pens,8,1.77
+11052,2025-12-18,South,Desk lamps,5,33.19
+11053,2025-12-21,North,Notebooks,7,6.73
+11054,2025-12-21,South,Notebooks,8,6.1
+11055,2025-12-21,North,Backpacks,4,48.17
+11056,2025-12-21,West,Backpacks,8,45.05
+11057,2025-12-21,North,Pens,12,1.69
+11058,2025-12-21,West,Desk lamps,4,29.11
+11059,2025-12-24,North,Notebooks,9,5.99
+11060,2025-12-24,South,Notebooks,7,6.33
+11061,2025-12-24,North,Backpacks,7,43.92
+11062,2025-12-24,South,Backpacks,6,46.14
+11063,2025-12-24,West,Backpacks,7,49.91
+11064,2025-12-24,North,Pens,11,1.84
+11065,2025-12-24,South,Pens,14,1.85
+11066,2025-12-24,North,Desk lamps,4,28.85
+11067,2025-12-24,South,Desk lamps,6,31.96
+11068,2025-12-27,North,Notebooks,6,5.99
+11069,2025-12-27,South,Notebooks,9,6.49
+11070,2025-12-27,West,Notebooks,7,5.91
+11071,2025-12-27,North,Backpacks,8,50.13
+11072,2025-12-27,South,Backpacks,6,48.4
+11073,2025-12-27,East,Backpacks,7,45.84
+11074,2025-12-27,West,Backpacks,6,44.0
+11075,2025-12-27,North,Pens,14,1.72
+11076,2025-12-27,East,Pens,10,1.67
+11077,2025-12-27,West,Pens,11,1.79
+11078,2025-12-27,North,Desk lamps,6,32.97
+11079,2025-12-27,South,Desk lamps,4,29.93
+11080,2025-12-27,East,Desk lamps,3,30.9
+11081,2025-12-27,West,Desk lamps,3,29.25
+11082,2025-12-30,North,Notebooks,8,6.32
+11083,2025-12-30,South,Notebooks,7,5.97
+11084,2025-12-30,East,Notebooks,9,6.2
+11085,2025-12-30,West,Notebooks,9,5.92
+11086,2025-12-30,North,Backpacks,6,48.56
+11087,2025-12-30,South,Pens,17,1.68
+11088,2025-12-30,East,Pens,12,1.85
+11089,2025-12-30,West,Pens,15,1.87
+11090,2025-12-30,North,Desk lamps,6,32.31
+11091,2025-12-30,South,Desk lamps,4,29.79
+11092,2025-12-30,West,Desk lamps,6,29.37
