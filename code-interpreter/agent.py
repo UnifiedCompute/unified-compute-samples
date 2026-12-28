@@ -40,10 +40,7 @@ def format_result(result: ExecResult) -> str:
     output = result.output
     if len(output) > MAX_RESULT_CHARS:
         output = output[:MAX_RESULT_CHARS] + f"\n[output cut at {MAX_RESULT_CHARS} characters]"
-    if result.timed_out:
-        status = "timed out"
-    else:
-        status = f"exit code {result.exit_code}"
+    status = "timed out" if result.timed_out else f"exit code {result.exit_code}"
     return f"[{status}, {result.duration_ms} ms]\n{output}"
 
 
